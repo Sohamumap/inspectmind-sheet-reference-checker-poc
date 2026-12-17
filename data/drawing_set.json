@@ -1,0 +1,27 @@
+{
+ "index": ["A-001", "A-101", "A-102", "A-201", "A-501", "A-601"],
+ "sheets": {
+  "A-001": {"notes": ["GENERAL NOTES. SEE 1/A-601 FOR DOOR SCHEDULE"], "details": []},
+  "A-101": {"notes": ["TYP. EXTERIOR WALL, SEE 3/A-501", "STAIR 1, SEE 2/A-502", "RATED CORRIDOR WALL, SEE 5/A-501"], "details": [],
+            "tags": {"door": ["101", "102", "103", "104"], "window": ["W1", "W2"]}},
+  "A-102": {"notes": ["ROOF ACCESS HATCH, SEE 4/A-501"], "details": [], "tags": {"door": ["201", "202"], "window": ["W1"]}},
+  "A-201": {"notes": ["BUILDING SECTION, WALL TYPES PER 1/A-501"], "details": ["1", "2"]},
+  "A-501": {"notes": [], "details": ["1", "2", "3", "4"]},
+  "A-601": {"notes": [], "details": ["1"]},
+  "A-701": {"notes": ["CEILING PLAN"], "details": []}
+ },
+ "schedules": {
+  "door": {"101": {}, "102": {}, "103": {}, "201": {}, "202": {}, "203": {}},
+  "window": {"W1": {}, "W2": {}, "W3": {}}
+ },
+ "drawing_values": {
+  "corridor wall fire rating": {"sheet": "A-101", "value": "1 HR"},
+  "office ceiling height": {"sheet": "A-201", "value": "9'-0\""},
+  "storefront glazing": {"sheet": "A-101", "value": "1\" insulated, low-e"}
+ },
+ "spec_values": {
+  "corridor wall fire rating": {"section": "09 21 16", "value": "2 HR"},
+  "office ceiling height": {"section": "09 51 13", "value": "9'-0\""},
+  "storefront glazing": {"section": "08 41 13", "value": "1\" insulated, low-e"}
+ }
+}
